@@ -1,0 +1,26 @@
+{{ $current := . }}
+<aside class="sidebar" aria-label="Sivuvalikko">
+  <h2><a href="{{ site.Home.RelPermalink }}"{{ if .IsHome }} aria-current="page"{{ end }}>Kaudet</a></h2>
+  <ul>
+    {{ range site.Menus.main }}<li><a href="{{ .URL }}"{{ if $current.HasMenuCurrent "main" . }} aria-current="page"{{ end }}{{ if $current.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>{{ end }}
+  </ul>
+  {{ if not .IsHome }}
+    {{ with .FirstSection }}
+      {{ $season := . }}
+
+
+      {{ $events := where $season.RegularPages "Params.group" "event" }}
+      {{ with $events }}
+        <h3>Osakilpailut</h3>
+        <ul>{{ range .ByWeight }}<li><a href="{{ .RelPermalink }}"{{ if eq .Permalink $current.Permalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>{{ end }}</ul>
+      {{ end }}
+
+      {{ $info := where $season.RegularPages "Params.group" "info" }}
+      {{ with $info }}
+        <h3>Säännöt ja tulokset</h3>
+        <ul>{{ range .ByWeight }}<li><a href="{{ .RelPermalink }}"{{ if eq .Permalink $current.Permalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>{{ end }}</ul>
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  <h2 class="sidebar-results"><a href="https://suunnistus.addiktio.org/kasa/tuloskasa/">Tulokset</a></h2>
+</aside>

@@ -1,0 +1,23 @@
+baseURL = "https://jlvarjo.github.io/liteacekuppi/"
+languageCode = "fi"
+defaultContentLanguage = "fi"
+title = "LiteAce-kuppi"
+
+theme = "hugo-bearblog"
+
+[params]
+  dateFormat = "2.1.2006"
+  hideMadeWithLine = true
+  description = "LiteAce-kuppi – Kuopion Suunnistajien yösuunnistussarja"
+
+# Each season is a top-level item; newest first.
+[[menu.main]]
+  name = "Syksy 2026"
+  pageRef = "/syksy-2026"
+  weight = 10
+
+[[menu.main]]
+  name = "Kevät 2026"
+  pageRef = "/kevat-2026"
+  weight = 20
+

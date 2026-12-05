@@ -1,0 +1,17 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ if not .Date.IsZero }}
+<p>
+  <i>
+    <time datetime='{{ .Date.Format "2006-01-02" }}'>
+      {{ .Date.Format (default "2.1.2006" .Site.Params.dateFormat) }}
+    </time>
+  </i>
+</p>
+{{ end }}
+<content>
+  {{ .Content }}
+</content>
+
+{{- partial "post_footer.html" . -}}
+{{ end }}

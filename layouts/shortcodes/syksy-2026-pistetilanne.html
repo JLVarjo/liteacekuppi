@@ -1,0 +1,10 @@
+{{- $file := "static/results/syksy-2026/liteacecup_pistetilanne_261107.html" -}}
+{{- $document := readFile $file -}}
+{{- $bodies := findRE `(?s)<body>.*</body>` $document -}}
+{{- if ne (len $bodies) 1 -}}
+  {{- errorf "Expected a body in %s" $file -}}
+{{- else -}}
+<div class="standings">
+  {{- replaceRE `(?s)^<body>|</body>$` "" (index $bodies 0) | safeHTML -}}
+</div>
+{{- end -}}

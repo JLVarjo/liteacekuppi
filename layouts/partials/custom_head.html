@@ -1,0 +1,60 @@
+<style>
+  :root {
+    --width: 960px;
+    --background-color: #e4e7e9;
+    --heading-color: #252a2e;
+    --text-color: #3c4348;
+    --link-color: #315d78;
+    --visited-color: #665d78;
+    --blockquote-color: #4a5156;
+  }
+  html {
+    min-height: 100%;
+    background-color: #d7dbde;
+    background-image:
+      linear-gradient(rgba(220, 224, 227, .62), rgba(220, 224, 227, .68)),
+      url("{{ "images/yleinen/LiteAce_Akusti_Kalliokoski.jpg" | relURL }}");
+    background-position: center, center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+  body { background-color: transparent; }
+  .layout { display: flex; gap: 2rem; align-items: flex-start; }
+  .layout main {
+    flex: 1;
+    min-width: 0;
+    padding: 1.5rem;
+    border: 1px solid rgba(126, 137, 145, .55);
+    border-radius: 8px;
+    background: rgba(245, 247, 248, .92);
+    box-shadow: 0 4px 18px rgba(34, 41, 46, .14);
+  }
+  .sidebar {
+    flex: 0 0 13rem;
+    box-sizing: border-box;
+    padding: 1rem;
+    font-size: .9rem;
+    position: sticky;
+    top: 1rem;
+    border: 1px solid rgba(126, 137, 145, .55);
+    border-radius: 8px;
+    background: rgba(235, 238, 240, .94);
+    box-shadow: 0 4px 18px rgba(34, 41, 46, .12);
+  }
+  .sidebar h2 { font-size: 1.1rem; margin: 0 0 .5rem; }
+  .sidebar h2.sidebar-results { margin-top: 1rem; }
+  .sidebar h3 { font-size: .95rem; margin: 1rem 0 .3rem; }
+  .sidebar ul { list-style: none; margin: 0; padding: 0; }
+  .sidebar li { margin: .25rem 0; }
+  .sidebar [aria-current="page"] { font-weight: bold; }
+  .standings { overflow-x: auto; }
+  .standings table { border-collapse: collapse; margin-bottom: 2em; }
+  .standings th, .standings td { border: 1px solid #999; padding: 4px 8px; }
+  .standings td.n { text-align: right; }
+  footer { color: #333a3f; }
+  @media (max-width: 720px) {
+    .layout { flex-direction: column; }
+    .sidebar { position: static; flex-basis: auto; width: 100%; }
+  }
+</style>
