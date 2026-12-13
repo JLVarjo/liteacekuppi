@@ -4,7 +4,7 @@ title: "Syksy 2026"
 
 ![LiteAce-kuppi](/images/yleinen/logo_tp.png)
 
-*7.11.2026 – Finaali juostu.* Pistelasku ja viiden osakilpailun jälkeiset lopputulokset on päivitetty. Tapahtumien tuloksia voi käydä katsomassa [Tuloskasasta](https://suunnistus.addiktio.org/kasa/tuloskasa).
+*7.11.2026 – Finaali juostu.* Pistelasku ja viiden osakilpailun jälkeiset lopputulokset on päivitetty. Tapahtumien tuloksia voi käydä katsomassa [Tuloskasasta](https://suunnistus.addiktio.org/kasa/tuloskasa). LiteAce-kupin ensimmäinen kausi innosti mukaan 49 suunnistajaa, jotka tekivät yhteensä 111 suunnistussuoritusta. Kiitos kaikille osallistujille!
 
 *4.10.2026 - Infoa!* LiteAce-kuppi pyörähtää käyntiin lauantai-iltana 10.10! Kyseessä on kaikille avoin 4-6 tapahtuman yhteislähtökuppi yösuunnistuksen ja yhteislähtöjen ystäville. Näissä tapahtumissa on tarjolla hajontaradat, rastiliput, emit-ajanotto, Livelox ja maastosta riippuen yksi tai kaksi ratavaihtoehtoa. Toisin sanoen mennään viime kevään vastaavan sarjan tyyliin, mutta nyt lisätään keitokseen myös pistelasku ja katsotaan ketkä ovat syksyn taitavimmat/nopeimmat/innokkaimmat yösuunnistajat. Vakavaa tämä ei silti ole, vaan pääasiallisena tarkoituksena on tarjota syksyistä hauskanpitoa kaikille valopäille! Sen vuoksi LiteAce-kupin kiertopalkinto onkin arvontapalkinto - saat yhden arpalipun arvontahattuun jokaisesta osallistumiskerrasta. 
 
